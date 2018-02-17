@@ -7,3 +7,4 @@
 <p> 5 - O total de produtos cadastrados no sistema.
 <p> 6 - Todos os produtos cadastrado no sistema.
 
+<p> 7 - Cadastrar o maximo de produtos e serviços possíveis, ou roubar essas informações das apis do mercado livre, wallmart ou afins
